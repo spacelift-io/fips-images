@@ -9,7 +9,7 @@ jobs:
   deployment:
     strategy:
       matrix:
-        target: [alpine-base, alpine-gcp, alpine-python, debian-base]
+        target: [alpine-base, alpine-gcp, alpine-python, alpine-python313, debian-base]
     name: Publish the image
     runs-on: ubuntu-latest
     permissions:
@@ -77,6 +77,7 @@ jobs:
             ```dockerfile
             FROM ghcr.io/spacelift-io/alpine-fips:gcp-latest
             FROM ghcr.io/spacelift-io/alpine-fips:python-latest
+            FROM ghcr.io/spacelift-io/alpine-fips:python313-latest
             FROM ghcr.io/spacelift-io/alpine-fips:base-latest
             FROM ghcr.io/spacelift-io/debian-fips:base-latest
             ```

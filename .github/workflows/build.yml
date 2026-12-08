@@ -12,7 +12,7 @@ jobs:
   deployment:
     strategy:
       matrix:
-        target: [alpine-base, alpine-gcp, alpine-python, debian-base]
+        target: [alpine-base, alpine-gcp, alpine-python, alpine-python313, debian-base]
         platform: [linux/amd64, linux/arm64]
     name: Build the image
     runs-on: ubuntu-latest

@@ -21,6 +21,13 @@ target "alpine-python" {
   context = "./"
 }
 
+target "alpine-python313" {
+  platforms = ["linux/amd64", "linux/arm64"]
+  args = {"BASE_IMAGE": "python:3.13-alpine"}
+  dockerfile = "alpine/Dockerfile"
+  context = "./"
+}
+
 target "debian-base" {
   platforms = ["linux/amd64", "linux/arm64"]
   dockerfile = "debian/Dockerfile"
